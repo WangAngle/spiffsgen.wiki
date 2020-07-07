@@ -1,6 +1,7 @@
 Welcome to the spiffsgen wiki!
 git@github.com:WangAngle/spiffsgen.git
 
+>
 #!/usr/bin/env python
 #
 # spiffsgen is a tool used to generate a spiffs image from a directory
@@ -18,6 +19,7 @@ git@github.com:WangAngle/spiffsgen.git
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
+>
 ~~~
 from __future__ import division
 import os
